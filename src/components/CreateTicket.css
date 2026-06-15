@@ -1,0 +1,46 @@
+.create-ticket-container{
+    padding: 30px;
+}
+
+.create-ticket-container h2{
+    margin-bottom: 25px;
+    color: #0b4f9c;
+}
+
+.ticket-form{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ticket-form input,
+.ticket-form textarea,
+.ticket-form select{
+
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.ticket-form textarea{
+    resize: none;
+    height: 120px;
+}
+
+.ticket-form button{
+
+    padding: 12px;
+    border: none;
+    background-color: #0b4f9c;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.ticket-form button:hover{
+    background-color: #083b74;
+}
